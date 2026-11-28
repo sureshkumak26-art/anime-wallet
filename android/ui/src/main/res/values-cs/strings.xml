@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">V Sync</string>
   <string name="nodes_import_node_latest_block">Nejnovější blok</string>
   <string name="nodes_import_node_latency">Latence</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Stream</string>
   <string name="nodes_import_node_warning_message">Vlastní uzly mohou být škodlivé a mohou zveřejnit vaše transakční data nebo poskytovat nepravdivé informace.</string>
   <string name="library_select_from_photo_library">Vyberte z knihovny fotografií</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Peněženka, ke které nemáte přístup, ale můžete sledovat její transakce a pohyby.</string>
   <string name="info_payment_verification_title">Ověření platby</string>
   <string name="info_payment_verification_description">Obchodník požaduje před platbou další informace.</string>
-  <string name="info_network_fee_description">Každá transakce v síti %1$s vyžaduje poplatek ve výši %2$s zaplacený těžařům za zpracování vaší transakce, nikoli Gem Wallet. Síťové poplatky se liší podle využití sítě.</string>
+  <string name="info_network_fee_description">Každá transakce v síti %1$s vyžaduje poplatek ve výši %2$s zaplacený těžařům za zpracování vaší transakce, nikoli Anime Wallet. Síťové poplatky se liší podle využití sítě.</string>
   <string name="info_transaction_error_description">Transakci nebylo možné dokončit kvůli chybě, jako je nedostatek finančních prostředků, neplatný vstup nebo odmítnutí ze strany sítě. Zkontrolujte podrobnosti a zkuste to znovu.</string>
   <string name="info_transaction_refunded_description">Výměnu nebylo možné dokončit, a proto poskytovatel vrátil prostředky do vaší peněženky.</string>
   <string name="info_transaction_pending_description">Transakce byla odeslána a čeká na potvrzení v síti. Doba zpracování se může lišit. Zkontrolujte prosím aktualizace.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Trhy</string>
   <string name="perpetuals_empty_state_no_markets_found">Nenalezeny žádné trhy</string>
   <string name="rewards_title">Odměny</string>
-  <string name="rewards_share_text">Připojte se ke Gem Wallet pomocí mého doporučovacího odkazu a získejte odměny: %1$s</string>
+  <string name="rewards_share_text">Připojte se ke Anime Wallet pomocí mého doporučovacího odkazu a získejte odměny: %1$s</string>
   <string name="rewards_my_referral_code">Můj doporučovací kód</string>
   <string name="rewards_invite_friends_title">Pozvat přátele</string>
   <string name="rewards_invite_friends_description">Získejte %1$s za každého přítele, který se připojí.</string>
