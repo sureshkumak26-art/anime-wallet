@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">这是一个您无法操作的钱包，但可以查看它的交易和资产变动。</string>
   <string name="info_payment_verification_title">付款身份验证</string>
   <string name="info_payment_verification_description">商家在付款前需要您提供更多信息。</string>
-  <string name="info_network_fee_description">%1$s 网络上的每笔交易都需要支付以 %2$s 计价的网络费用，该费用支付给矿工用于处理交易，而非支付给 Gem Wallet。网络费用会随网络使用情况而变化。</string>
+  <string name="info_network_fee_description">%1$s 网络上的每笔交易都需要支付以 %2$s 计价的网络费用，该费用支付给矿工用于处理交易，而非支付给 Anime Wallet。网络费用会随网络使用情况而变化。</string>
   <string name="info_transaction_error_description">由于资金不足、输入无效或网络拒绝等错误，交易无法完成。请检查详情并重试。</string>
   <string name="info_transaction_refunded_description">兑换未能完成，服务商已将资金退回您的钱包。</string>
   <string name="info_transaction_pending_description">交易已提交，正在等待网络确认。处理时间可能有所不同。请稍后查看更新。</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">市场</string>
   <string name="perpetuals_empty_state_no_markets_found">未找到任何市场</string>
   <string name="rewards_title">积分</string>
-  <string name="rewards_share_text">通过我的邀请链接加入 Gem Wallet，即可获得积分：%1$s</string>
+  <string name="rewards_share_text">通过我的邀请链接加入 Anime Wallet，即可获得积分：%1$s</string>
   <string name="rewards_my_referral_code">我的邀请码</string>
   <string name="rewards_invite_friends_title">邀请好友</string>
   <string name="rewards_invite_friends_description">每邀请一位好友加入，即可赚取 %1$s。</string>
