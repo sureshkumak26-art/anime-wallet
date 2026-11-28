@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Кошелек, к которому у вас нет доступа, но вы можете следить за его транзакциями и движениями.</string>
   <string name="info_payment_verification_title">Проверка платежа</string>
   <string name="info_payment_verification_description">Продавцу требуется дополнительная информация перед оплатой.</string>
-  <string name="info_network_fee_description">Каждая транзакция в сети %1$s требует плату в %2$s выплачиваемую майнерам за обработку вашей транзакции, а не Gem Wallet. Сетевые сборы варьируются в зависимости от использования сети.</string>
+  <string name="info_network_fee_description">Каждая транзакция в сети %1$s требует плату в %2$s выплачиваемую майнерам за обработку вашей транзакции, а не Anime Wallet. Сетевые сборы варьируются в зависимости от использования сети.</string>
   <string name="info_transaction_error_description">Транзакция не может быть завершена из-за ошибки, например, недостаточно средств, неверных данных или отклонения сетью. Пожалуйста, проверьте детали и повторите попытку.</string>
   <string name="info_transaction_refunded_description">Обмен не удалось завершить, поэтому провайдер вернул средства на ваш кошелек.</string>
   <string name="info_transaction_pending_description">Транзакция была отправлена и ожидает подтверждения в сети. Время обработки может меняться. Пожалуйста, проверяйте обновления.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Рынки</string>
   <string name="perpetuals_empty_state_no_markets_found">Рынки не найдены</string>
   <string name="rewards_title">Награды</string>
-  <string name="rewards_share_text">Присоединяйтесь к Gem Wallet по моей реферальной ссылке и получайте награды: %1$s</string>
+  <string name="rewards_share_text">Присоединяйтесь к Anime Wallet по моей реферальной ссылке и получайте награды: %1$s</string>
   <string name="rewards_my_referral_code">Мой реферальный код</string>
   <string name="rewards_invite_friends_title">Пригласите друзей</string>
   <string name="rewards_invite_friends_description">Зарабатывайте %1$s за каждого друга, который присоединится.</string>
