@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">सिंक में</string>
   <string name="nodes_import_node_latest_block">नवीनतम ब्लॉक</string>
   <string name="nodes_import_node_latency">विलंबता</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">स्ट्रीम</string>
   <string name="nodes_import_node_warning_message">कस्टम नोड्स दुर्भावनापूर्ण हो सकते हैं और आपके लेनदेन डेटा को उजागर कर सकते हैं या गलत जानकारी प्रदान कर सकते हैं।</string>
   <string name="library_select_from_photo_library">फोटो लाइब्रेरी से चयन करें</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">एक वॉलेट जिस तक आपकी पहुंच नहीं है, लेकिन आप इसके लेनदेन और गतिविधियों पर नजर रख सकते हैं।</string>
   <string name="info_payment_verification_title">भुगतान सत्यापन</string>
   <string name="info_payment_verification_description">व्यापारी को भुगतान से पहले अतिरिक्त जानकारी आवश्यक है।</string>
-  <string name="info_network_fee_description">%1$s नेटवर्क पर प्रत्येक लेनदेन के लिए आपके लेनदेन को संसाधित करने के लिए खनिकों को भुगतान किए जाने वाले %2$s शुल्क की आवश्यकता होती है, Gem Wallet की नहीं। नेटवर्क शुल्क नेटवर्क उपयोग के आधार पर भिन्न होता है।</string>
+  <string name="info_network_fee_description">%1$s नेटवर्क पर प्रत्येक लेनदेन के लिए आपके लेनदेन को संसाधित करने के लिए खनिकों को भुगतान किए जाने वाले %2$s शुल्क की आवश्यकता होती है, Anime Wallet की नहीं। नेटवर्क शुल्क नेटवर्क उपयोग के आधार पर भिन्न होता है।</string>
   <string name="info_transaction_error_description">अपर्याप्त धनराशि, अमान्य इनपुट या नेटवर्क द्वारा अस्वीकृति जैसी किसी त्रुटि के कारण लेनदेन पूरा नहीं हो सका। कृपया विवरण की समीक्षा करें और पुनः प्रयास करें।</string>
   <string name="info_transaction_refunded_description">स्वैप पूरा नहीं हो सका, इसलिए प्रदाता ने राशि आपके बटुए में वापस भेज दी।</string>
   <string name="info_transaction_pending_description">लेन-देन सबमिट कर दिया गया है और नेटवर्क पर पुष्टि की प्रतीक्षा कर रहा है। प्रसंस्करण समय अलग-अलग हो सकता है। कृपया अपडेट के लिए वापस जाँच करें।</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">बाज़ार</string>
   <string name="perpetuals_empty_state_no_markets_found">कोई बाज़ार नहीं मिला</string>
   <string name="rewards_title">पुरस्कार</string>
-  <string name="rewards_share_text">मेरे रेफरल लिंक से Gem Wallet से जुड़ें और पुरस्कार कमाएं: %1$s</string>
+  <string name="rewards_share_text">मेरे रेफरल लिंक से Anime Wallet से जुड़ें और पुरस्कार कमाएं: %1$s</string>
   <string name="rewards_my_referral_code">मेरा रेफरल कोड</string>
   <string name="rewards_invite_friends_title">मित्रों को आमंत्रित करें</string>
   <string name="rewards_invite_friends_description">जुड़ने वाले हर दोस्त के लिए %1$s कमाएं।</string>
