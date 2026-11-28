@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Dalam Segerak</string>
   <string name="nodes_import_node_latest_block">Blok Terkini</string>
   <string name="nodes_import_node_latency">Latensi</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Strim</string>
   <string name="nodes_import_node_warning_message">Nod tersuai boleh berniat jahat dan mungkin mendedahkan data transaksi anda atau memberikan maklumat palsu.</string>
   <string name="library_select_from_photo_library">Pilih daripada Pustaka Foto</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Dompet yang anda tidak mempunyai akses, tetapi anda boleh menonton transaksi dan pergerakannya.</string>
   <string name="info_payment_verification_title">Pengesahan Pembayaran</string>
   <string name="info_payment_verification_description">Peniaga memerlukan maklumat tambahan sebelum pembayaran.</string>
-  <string name="info_network_fee_description">Setiap transaksi pada rangkaian %1$s memerlukan bayaran dalam %2$s dibayar kepada pelombong untuk memproses transaksi anda, bukan Gem Wallet. Yuran rangkaian berbeza-beza berdasarkan penggunaan rangkaian.</string>
+  <string name="info_network_fee_description">Setiap transaksi pada rangkaian %1$s memerlukan bayaran dalam %2$s dibayar kepada pelombong untuk memproses transaksi anda, bukan Anime Wallet. Yuran rangkaian berbeza-beza berdasarkan penggunaan rangkaian.</string>
   <string name="info_transaction_error_description">Urus niaga tidak dapat diselesaikan kerana ralat, seperti dana tidak mencukupi, input tidak sah atau penolakan oleh rangkaian. Sila semak butiran dan cuba lagi.</string>
   <string name="info_transaction_refunded_description">Pertukaran tidak dapat diselesaikan, jadi pembekal memulangkan dana ke dompet anda.</string>
   <string name="info_transaction_pending_description">Urus niaga telah diserahkan dan sedang menunggu pengesahan pada rangkaian. Masa pemprosesan mungkin berbeza-beza. Sila semak semula untuk kemas kini.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Pasaran</string>
   <string name="perpetuals_empty_state_no_markets_found">Tiada pasaran ditemui</string>
   <string name="rewards_title">Ganjaran</string>
-  <string name="rewards_share_text">Sertai Gem Wallet dengan pautan rujukan saya dan dapatkan ganjaran: %1$s</string>
+  <string name="rewards_share_text">Sertai Anime Wallet dengan pautan rujukan saya dan dapatkan ganjaran: %1$s</string>
   <string name="rewards_my_referral_code">Kod rujukan saya</string>
   <string name="rewards_invite_friends_title">Jemput Rakan-rakan</string>
   <string name="rewards_invite_friends_description">Dapatkan %1$s untuk setiap rakan yang menyertai.</string>
