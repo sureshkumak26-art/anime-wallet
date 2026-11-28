@@ -27,7 +27,7 @@ env:
 
 jobs:
   build:
-    name: Build universal Android APK
+    name: Build signed universal Android test APK
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -49,13 +49,15 @@ jobs:
           just install-toolchains
           just install-ndk
 
-      - name: Build universal release APK
-        run: ./gradlew --no-daemon assembleUniversalRelease
+      # Debug variants are automatically signed with the CI debug keystore.
+      # This is for device testing, not a production wallet release.
+      - name: Build signed universal test APK
+        run: ./gradlew --no-daemon assembleUniversalDebug
 
-      - name: Upload APK artifact
+      - name: Upload signed APK artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: anime-wallet-universal-release-apk
-          path: android/app/build/outputs/apk/universal/release/*.apk
+          name: anime-wallet-universal-signed-test-apk
+          path: android/app/build/outputs/apk/universal/debug/*.apk
           if-no-files-found: error
           retention-days: 14
