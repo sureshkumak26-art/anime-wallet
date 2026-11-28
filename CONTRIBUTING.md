@@ -1,33 +1,34 @@
-# Contributing
+# Contributing to Anime Wallet
 
-Thank you for your interest in contributing to Gem Wallet! If you have any questions, feel free to ask on [Discord](https://discord.gg/aWkq5sj7SY) or [Telegram](https://t.me/gemwallet_developers).
+Thank you for helping improve Anime Wallet.
 
-## Feature Requests and Bug Reports
+## Bug reports and feature requests
 
-Feature requests and bug reports should be posted as [GitHub Issues](https://github.com/gemwalletcom/wallet/issues/new).
-In an issue, please describe what you did, what you expected, and what happened instead.
+Open an issue in this repository. Include:
+- What you were trying to do
+- The steps to reproduce the issue
+- What you expected to happen
+- What actually happened
+- Relevant device, Android/iOS, and app version details
 
-If you think that you have identified an issue with Gem Wallet that might compromise
-its users' security, please do not open a public issue on GitHub. Instead,
-we ask you to refer to [Security Policy](SECURITY.md).
+Do not post recovery phrases, private keys, passwords, or other secrets in an issue.
 
-## Sending Pull Requests
+## Security reports
 
-There are several ways to identify an area where you can contribute:
+If you discover a vulnerability that could put users or funds at risk, follow [SECURITY.md](SECURITY.md) and report it privately rather than publishing exploit details.
 
-* You can reach out by sending a message in the developer community communication channel, either with a specific contribution in mind or in general by saying "I want to help!".
-* Occasionally, some issues on Github may be labelled with `help wanted` or `good first issue` tags.
+## Pull requests
 
-### Discuss First
-Before sending a feature pull request, it's always better to open a issue first to discuss whether it is desired and the design of the feature. 
+1. Discuss large changes in an issue before starting work.
+2. Keep changes focused and include tests where practical.
+3. Preserve non-custodial security and existing wallet functionality.
+4. Do not remove GPL-3.0 license notices or required upstream attribution.
+5. Describe the change and any verification performed in the pull request.
 
-### Branch Model
-We use the [Fork and Pull](https://git-scm.com/book/en/v2/Git-Basics-Fork-and-Pull) model and [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) to work on this repository.
+## Repository layout
 
-Main branch is `main`.
+- `android/` — Android application
+- `ios/` — iOS application
+- `core/` — shared Rust wallet functionality
 
-This repository is a monorepo:
-
-* iOS application code lives under `ios/`
-* Android application code lives under `android/`
-* Shared Rust core lives under `core/`
+The project is a derivative of the upstream Gem Wallet codebase. See the README and LICENSE for attribution and licensing details.
