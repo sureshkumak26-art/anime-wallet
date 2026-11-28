@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Katika Usawazishaji</string>
   <string name="nodes_import_node_latest_block">Block Karibuni</string>
   <string name="nodes_import_node_latency">Kuchelewa</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Mtiririko</string>
   <string name="nodes_import_node_warning_message">Nodi maalum zinaweza kuwa na nia mbaya na zinaweza kufichua data ya muamala wako au kutoa taarifa za uongo.</string>
   <string name="library_select_from_photo_library">Chagua kutoka kwa Maktaba ya Picha</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Mkoba ambao huna ufikiaji, lakini unaweza kutazama shughuli na harakati zake.</string>
   <string name="info_payment_verification_title">Uthibitisho wa Malipo</string>
   <string name="info_payment_verification_description">Mfanyabiashara anahitaji maelezo ya ziada kabla ya malipo.</string>
-  <string name="info_network_fee_description">Kila muamala kwenye mtandao wa %1$s unahitaji ada ya %2$s kulipwa kwa wachimbaji ili kushughulikia muamala wako, si Gem Wallet. Ada za mtandao hutofautiana kulingana na matumizi ya mtandao.</string>
+  <string name="info_network_fee_description">Kila muamala kwenye mtandao wa %1$s unahitaji ada ya %2$s kulipwa kwa wachimbaji ili kushughulikia muamala wako, si Anime Wallet. Ada za mtandao hutofautiana kulingana na matumizi ya mtandao.</string>
   <string name="info_transaction_error_description">Muamala haukuweza kukamilika kwa sababu ya hitilafu, kama vile uhaba wa fedha, ingizo batili au kukataliwa na mtandao. Tafadhali kagua maelezo na ujaribu tena.</string>
   <string name="info_transaction_refunded_description">Ubadilishaji haukuweza kukamilika, kwa hivyo mtoa huduma amerejesha fedha kwenye mkoba wako.</string>
   <string name="info_transaction_pending_description">Muamala umewasilishwa na unasubiri uthibitisho kwenye mtandao. Nyakati za usindikaji zinaweza kutofautiana. Tafadhali angalia tena kwa sasisho.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Masoko</string>
   <string name="perpetuals_empty_state_no_markets_found">Hakuna masoko yaliyopatikana</string>
   <string name="rewards_title">Zawadi</string>
-  <string name="rewards_share_text">Jiunge Gem Wallet kwa kutumia kiungo changu cha rufaa na upate zawadi: %1$s</string>
+  <string name="rewards_share_text">Jiunge Anime Wallet kwa kutumia kiungo changu cha rufaa na upate zawadi: %1$s</string>
   <string name="rewards_my_referral_code">Nambari yangu ya rufaa</string>
   <string name="rewards_invite_friends_title">Alika Marafiki</string>
   <string name="rewards_invite_friends_description">Pata %1$s kwa kila rafiki anayejiunga.</string>
