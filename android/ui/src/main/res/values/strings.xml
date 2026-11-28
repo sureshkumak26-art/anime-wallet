@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">In Sync</string>
   <string name="nodes_import_node_latest_block">Latest Block</string>
   <string name="nodes_import_node_latency">Latency</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Stream</string>
   <string name="nodes_import_node_warning_message">Custom nodes can be malicious and may expose your transaction data or provide false information.</string>
   <string name="library_select_from_photo_library">Select from Photo Library</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">A wallet that you do not have access to, but you can watch its transactions and movements.</string>
   <string name="info_payment_verification_title">Payment Verification</string>
   <string name="info_payment_verification_description">The merchant requires additional information before the payment.</string>
-  <string name="info_network_fee_description">Every transaction on the %1$s network requires a fee in %2$s paid to miners to process your transaction, not Gem Wallet. Network fees vary based on network usage.</string>
+  <string name="info_network_fee_description">Every transaction on the %1$s network requires a fee in %2$s paid to miners to process your transaction, not Anime Wallet. Network fees vary based on network usage.</string>
   <string name="info_transaction_error_description">The transaction could not be completed due to an error, such as insufficient funds, invalid input, or rejection by the network. Please review the details and try again.</string>
   <string name="info_transaction_refunded_description">The swap could not be completed, so the provider returned the funds to your wallet.</string>
   <string name="info_transaction_pending_description">The transaction has been submitted and is awaiting confirmation on the network. Processing times may vary. Please check back for updates.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Markets</string>
   <string name="perpetuals_empty_state_no_markets_found">No markets found</string>
   <string name="rewards_title">Rewards</string>
-  <string name="rewards_share_text">Join Gem Wallet with my referral link and earn rewards: %1$s</string>
+  <string name="rewards_share_text">Join Anime Wallet with my referral link and earn rewards: %1$s</string>
   <string name="rewards_my_referral_code">My referral code</string>
   <string name="rewards_invite_friends_title">Invite Friends</string>
   <string name="rewards_invite_friends_description">Earn %1$s for each friend who joins.</string>
@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">This approval lets a regular wallet address (EOA) use your assets. Confirm only if you trust this address.</string>
   <string name="simulation_warning_nft_collection_approval_title">Full NFT collection access requested</string>
   <string name="simulation_warning_unlimited_token_approval_title">Unlimited token approval</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Security Warning</string>
   <string name="rootcheck_jailbreak_body">Your device appears to be jailbroken. This may put your wallet and funds at risk.</string>
   <string name="rootcheck_body">Your device appears to have root access, which can significantly increase security risks. Using this app on a rooted device may expose your assets to unauthorized access and potential loss. For the safety of your funds, we strongly recommend using a non-rooted device.</string>
