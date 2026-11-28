@@ -11,11 +11,7 @@ pub struct GemSocialLink {
 
 pub fn community_links() -> Vec<GemSocialLink> {
     let links = [
-        (LinkType::X, "https://x.com/GemWallet"),
-        (LinkType::Discord, "https://discord.gg/aWkq5sj7SY"),
-        (LinkType::Telegram, "https://t.me/gemwallet"),
-        (LinkType::GitHub, "https://github.com/gemwalletcom"),
-        (LinkType::YouTube, "https://www.youtube.com/@gemwallet"),
+        (LinkType::GitHub, "https://github.com/sureshkumak26-art/anime-wallet"),
     ]
     .into_iter()
     .map(|(link_type, url)| AssetLink::new(url, link_type))
@@ -72,7 +68,7 @@ mod tests {
     #[test]
     fn test_community_links_come_in_display_order() {
         let types: Vec<LinkType> = community_links().into_iter().map(|link| link.link_type).collect();
-        assert_eq!(types, [LinkType::X, LinkType::Telegram, LinkType::YouTube, LinkType::GitHub, LinkType::Discord]);
+        assert_eq!(types, [LinkType::GitHub]);
     }
 
     #[test]
