@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Synchronisé</string>
   <string name="nodes_import_node_latest_block">Dernier bloc</string>
   <string name="nodes_import_node_latency">Latence</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Flux</string>
   <string name="nodes_import_node_warning_message">Les nœuds personnalisés peuvent être malveillants et exposer vos données de transaction ou fournir de fausses informations.</string>
   <string name="library_select_from_photo_library">Sélectionner dans la photothèque</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Un portefeuille auquel vous n\'avez pas accès, mais dont vous pouvez surveiller les transactions et les mouvements.</string>
   <string name="info_payment_verification_title">Vérification du paiement</string>
   <string name="info_payment_verification_description">Le marchand requiert des informations supplémentaires avant le paiement.</string>
-  <string name="info_network_fee_description">Chaque transaction sur le réseau %1$s nécessite des frais en %2$s payés aux mineurs pour traiter votre transaction, et non à Gem Wallet. Les frais de réseau varient en fonction de l\'utilisation du réseau.</string>
+  <string name="info_network_fee_description">Chaque transaction sur le réseau %1$s nécessite des frais en %2$s payés aux mineurs pour traiter votre transaction, et non à Anime Wallet. Les frais de réseau varient en fonction de l\'utilisation du réseau.</string>
   <string name="info_transaction_error_description">La transaction n\'a pas pu être finalisée en raison d\'une erreur, telle que des fonds insuffisants, une saisie non valide ou un rejet par le réseau. Veuillez vérifier les détails et réessayer.</string>
   <string name="info_transaction_refunded_description">L’échange n’a pas pu être finalisé : le fournisseur a donc renvoyé les fonds vers votre portefeuille.</string>
   <string name="info_transaction_pending_description">La transaction a été soumise et est en attente de confirmation sur le réseau. Les délais de traitement peuvent varier. Veuillez consulter régulièrement les mises à jour.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Marchés</string>
   <string name="perpetuals_empty_state_no_markets_found">Aucun marché trouvé</string>
   <string name="rewards_title">Récompenses</string>
-  <string name="rewards_share_text">Rejoignez Gem Wallet avec mon lien de parrainage et gagnez des récompenses : %1$s</string>
+  <string name="rewards_share_text">Rejoignez Anime Wallet avec mon lien de parrainage et gagnez des récompenses : %1$s</string>
   <string name="rewards_my_referral_code">Mon code de parrainage</string>
   <string name="rewards_invite_friends_title">Inviter des amis</string>
   <string name="rewards_invite_friends_description">Gagnez %1$s pour chaque ami qui s\'inscrit.</string>
