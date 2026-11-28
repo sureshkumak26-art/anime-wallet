@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Synkroniseret</string>
   <string name="nodes_import_node_latest_block">Seneste blok</string>
   <string name="nodes_import_node_latency">Latency</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Stream</string>
   <string name="nodes_import_node_warning_message">Brugerdefinerede noder kan være skadelige og kan eksponere dine transaktionsdata eller give falske oplysninger.</string>
   <string name="library_select_from_photo_library">Vælg fra fotobibliotek</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">En tegnebog, som du ikke har adgang til, men du kan se dens transaktioner og bevægelser.</string>
   <string name="info_payment_verification_title">Betalingsverificering</string>
   <string name="info_payment_verification_description">Forhandleren kræver yderligere oplysninger før betalingen.</string>
-  <string name="info_network_fee_description">Hver transaktion på %1$s netværket kræver et gebyr i %2$s betalt til minearbejdere for at behandle din transaktion, ikke Gem Wallet. Netværksgebyrer varierer afhængigt af netværksbrug.</string>
+  <string name="info_network_fee_description">Hver transaktion på %1$s netværket kræver et gebyr i %2$s betalt til minearbejdere for at behandle din transaktion, ikke Anime Wallet. Netværksgebyrer varierer afhængigt af netværksbrug.</string>
   <string name="info_transaction_error_description">Transaktionen kunne ikke gennemføres på grund af en fejl, såsom utilstrækkelige midler, ugyldigt input eller afvisning af netværket. Gennemgå venligst detaljerne og prøv igen.</string>
   <string name="info_transaction_refunded_description">Byttet kunne ikke gennemføres, så udbyderen sendte midlerne tilbage til din tegnebog.</string>
   <string name="info_transaction_pending_description">Transaktionen er blevet indsendt og afventer bekræftelse på netværket. Behandlingstiderne kan variere. Kom venligst tilbage for opdateringer.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Markeder</string>
   <string name="perpetuals_empty_state_no_markets_found">Ingen markeder fundet</string>
   <string name="rewards_title">Belønninger</string>
-  <string name="rewards_share_text">Deltag Gem Wallet med mit henvisningslink og optjen belønninger: %1$s</string>
+  <string name="rewards_share_text">Deltag Anime Wallet med mit henvisningslink og optjen belønninger: %1$s</string>
   <string name="rewards_my_referral_code">Min henvisningskode</string>
   <string name="rewards_invite_friends_title">Inviter venner</string>
   <string name="rewards_invite_friends_description">Optjen %1$s for hver ven, der tilmelder sig.</string>
