@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">Wannan amincewar tana ba adireshin walat na yau da kullum (EOA) damar amfani da kadarorinku. Tabbatar kawai idan kun amince da wannan adireshin.</string>
   <string name="simulation_warning_nft_collection_approval_title">An nemi cikakken damar tattara NFT</string>
   <string name="simulation_warning_unlimited_token_approval_title">Amincewa da alamar mara iyaka</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Gargadin Tsaro</string>
   <string name="rootcheck_jailbreak_body">Na\'urarka ta bayyana an yi mata jailbreak. Wannan na iya sa Wallet da kuɗin ku cikin haɗari.</string>
   <string name="rootcheck_body">Na\'urarka ta bayyana tana da tushen shiga, wanda zai iya ƙara haɗarin tsaro sosai. Yin amfani da wannan ƙa\'idar akan na\'ura mai tushe na iya fallasa kadarorin ku zuwa shiga mara izini da yuwuwar asara. Don amincin kuɗin ku, muna ba da shawarar yin amfani da na\'urar da ba ta da tushe.</string>
