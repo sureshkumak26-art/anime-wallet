@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">Hinahayaan ng pag-aprubang ito ang isang karaniwang wallet address (EOA) na gamitin ang iyong mga asset. Kumpirmahin lang kung pinagkakatiwalaan mo ang address na ito.</string>
   <string name="simulation_warning_nft_collection_approval_title">Hiniling ang kumpletong access sa koleksyon ng NFT</string>
   <string name="simulation_warning_unlimited_token_approval_title">Walang limitasyong pag-apruba ng token</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Babala sa Seguridad</string>
   <string name="rootcheck_jailbreak_body">Mukhang naka-jailbreak ang iyong device. Maaari nitong ilagay sa panganib ang iyong wallet at mga pondo.</string>
   <string name="rootcheck_body">Mukhang may root access ang iyong device, na maaaring makabuluhang magpapataas ng mga panganib sa seguridad. Ang paggamit ng app na ito sa isang naka-root na device ay maaaring maglantad sa iyong mga asset sa hindi awtorisadong pag-access at potensyal na pagkawala. Para sa kaligtasan ng iyong mga pondo, lubos naming inirerekomenda ang paggamit ng hindi naka-root na device.</string>
