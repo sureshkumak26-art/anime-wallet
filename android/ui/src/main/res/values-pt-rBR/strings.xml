@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">Esta aprovação permite que um endereço de carteira comum (EOA) use seus ativos. Confirme somente se você confia neste endereço.</string>
   <string name="simulation_warning_nft_collection_approval_title">Acesso total à coleção de NFTs solicitado</string>
   <string name="simulation_warning_unlimited_token_approval_title">Aprovação ilimitada de tokens</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Aviso de segurança</string>
   <string name="rootcheck_jailbreak_body">Seu dispositivo parece ter jailbreak. Isso pode colocar sua carteira e seus fundos em risco.</string>
   <string name="rootcheck_body">Seu dispositivo parece ter acesso root, o que pode aumentar significativamente os riscos de segurança. Usar este aplicativo em um dispositivo rooteado pode expor seus ativos a acesso não autorizado e perda potencial. Para a segurança de seus fundos, recomendamos fortemente usar um dispositivo não rooteado.</string>
