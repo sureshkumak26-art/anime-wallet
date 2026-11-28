@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">Це схвалення дозволяє звичайній адресі гаманця (EOA) використовувати ваші активи. Підтверджуйте, лише якщо довіряєте цій адресі.</string>
   <string name="simulation_warning_nft_collection_approval_title">Запитується повний доступ до колекції NFT</string>
   <string name="simulation_warning_unlimited_token_approval_title">Необмежене схвалення токенів</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Попередження безпеки</string>
   <string name="rootcheck_jailbreak_body">Схоже, на вашому пристрої виконано джейлбрейк. Це може поставити під загрозу гаманець і кошти.</string>
   <string name="rootcheck_body">Схоже, ваш пристрій має root-доступ, що може значно збільшити ризики для безпеки. Використання цієї програми на пристрої з root-доступом може наражати ваші активи на несанкціонований доступ і потенційну втрату. Для безпеки ваших коштів ми наполегливо рекомендуємо використовувати пристрій без root-доступу.</string>
