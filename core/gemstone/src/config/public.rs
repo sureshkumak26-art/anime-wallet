@@ -16,18 +16,18 @@ pub enum PublicUrl {
     DMG,
 }
 
-pub const WEBSITE_URL: &str = "https://gemwallet.com";
+pub const WEBSITE_URL: &str = "https://github.com/sureshkumak26-art/anime-wallet";
 pub const ASSETS_URL: &str = "https://assets.gemwallet.com";
-pub const DOWNLOADS_URL: &str = "https://downloads.gemwallet.com";
+pub const DOWNLOADS_URL: &str = "https://github.com/sureshkumak26-art/anime-wallet/releases";
 pub const API_URL: &str = "https://api.gemwallet.com";
 pub const DEVICE_STREAM_PATH: &str = "/v1/devices/stream";
 
 pub fn apk_download_url(version: &str) -> String {
-    format!("{DOWNLOADS_URL}/apk/gem_wallet_universal_{version}.apk")
+    format!("{DOWNLOADS_URL}/tag/v{version}")
 }
 
 pub fn dmg_download_url(version: &str) -> String {
-    format!("{DOWNLOADS_URL}/dmg/gem_wallet_{version}.dmg")
+    format!("{DOWNLOADS_URL}/tag/v{version}")
 }
 
 pub fn device_stream_url() -> String {
@@ -48,13 +48,13 @@ impl PublicUrl {
             Self::Assets => ASSETS_URL.to_string(),
             Self::PrivacyPolicy => format!("{WEBSITE_URL}/privacy"),
             Self::TermsOfService => format!("{WEBSITE_URL}/terms"),
-            Self::Support => format!("{WEBSITE_URL}/support"),
-            Self::CodebaseIos => "https://github.com/gemwalletcom/gem-ios/".to_string(),
-            Self::CodebaseAndroid => "https://github.com/gemwalletcom/gem-android/".to_string(),
-            Self::AppStore => "https://apps.apple.com/app/apple-store/id6448712670".to_string(),
-            Self::PlayStore => format!("https://play.google.com/store/apps/details?id={GEM_ANDROID_PACKAGE_ID}"),
-            Self::APK => format!("{DOWNLOADS_URL}/apk/gem_wallet_latest.apk"),
-            Self::DMG => format!("{DOWNLOADS_URL}/dmg/gem_wallet_latest.dmg"),
+            Self::Support => "https://github.com/sureshkumak26-art/anime-wallet/issues".to_string(),
+            Self::CodebaseIos => "https://github.com/sureshkumak26-art/anime-wallet".to_string(),
+            Self::CodebaseAndroid => "https://github.com/sureshkumak26-art/anime-wallet".to_string(),
+            Self::AppStore => "https://github.com/sureshkumak26-art/anime-wallet/releases/latest".to_string(),
+            Self::PlayStore => "https://github.com/sureshkumak26-art/anime-wallet/releases/latest".to_string(),
+            Self::APK => format!("{DOWNLOADS_URL}/latest"),
+            Self::DMG => format!("{DOWNLOADS_URL}/latest"),
         }
     }
 
