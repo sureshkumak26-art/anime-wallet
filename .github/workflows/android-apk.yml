@@ -1,0 +1,61 @@
+name: Build Anime Wallet Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "android/**"
+      - "core/**"
+      - "rust-toolchain.toml"
+      - "localization/**"
+      - ".gitmodules"
+      - ".github/actions/**"
+      - ".github/workflows/android-apk.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: anime-wallet-apk-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+  SCCACHE_GHA_ENABLED: "true"
+  RUSTC_WRAPPER: "sccache"
+
+jobs:
+  build:
+    name: Build universal Android APK
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+
+      - name: Setup Android and Rust toolchains
+        uses: ./.github/actions/setup-android-ci
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@3f5f9adaf7d9fecd50b5935e54106014257a94e6 # v6.4.0
+
+      - name: Install Android native targets and NDK
+        run: |
+          just install-toolchains
+          just install-ndk
+
+      - name: Build universal release APK
+        run: ./gradlew --no-daemon assembleUniversalRelease
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v4
+        with:
+          name: anime-wallet-universal-release-apk
+          path: android/app/build/outputs/apk/universal/release/*.apk
+          if-no-files-found: error
+          retention-days: 14
