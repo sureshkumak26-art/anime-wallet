@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">درحال همگام سازی</string>
   <string name="nodes_import_node_latest_block">آخرین بلاک</string>
   <string name="nodes_import_node_latency">تاخیر</string>
-  <string name="nodes_gem_wallet_node">گره Gem Wallet</string>
+  <string name="nodes_gem_wallet_node">گره Anime Wallet</string>
   <string name="nodes_stream">استریم</string>
   <string name="nodes_import_node_warning_message">گره‌های سفارشی می‌توانند مخرب باشند و ممکن است داده‌های تراکنش شما را افشا کنند یا اطلاعات نادرست ارائه دهند.</string>
   <string name="library_select_from_photo_library">انتخاب از تصاویر گالری</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">کیف پولی که به آن دسترسی ندارید اما می توانید تراکنش ها و حرکات آن را تماشا کنید.</string>
   <string name="info_payment_verification_title">تأیید پرداخت</string>
   <string name="info_payment_verification_description">فروشنده پیش از پرداخت به اطلاعات بیشتری نیاز دارد.</string>
-  <string name="info_network_fee_description">هر تراکنش در شبکه %1$s نیاز به کارمزدی در %2$s دارد که برای پردازش تراکنش شما به استخراج کنندگان پرداخت می شود، نه Gem Wallet. هزینه های شبکه بر اساس استفاده از شبکه متفاوت است.</string>
+  <string name="info_network_fee_description">هر تراکنش در شبکه %1$s نیاز به کارمزدی در %2$s دارد که برای پردازش تراکنش شما به استخراج کنندگان پرداخت می شود، نه Anime Wallet. هزینه های شبکه بر اساس استفاده از شبکه متفاوت است.</string>
   <string name="info_transaction_error_description">تراکنش به دلیل خطایی مانند موجودی ناکافی، ورودی نامعتبر یا رد شدن توسط شبکه، انجام نشد. لطفاً جزئیات را بررسی کرده و دوباره امتحان کنید.</string>
   <string name="info_transaction_refunded_description">مبادله انجام نشد، بنابراین ارائه دهنده وجوه را به کیف پول شما بازگرداند.</string>
   <string name="info_transaction_pending_description">تراکنش ارسال شده و در انتظار تأیید در شبکه است. زمان پردازش ممکن است متفاوت باشد. لطفاً برای به‌روزرسانی‌ها دوباره مراجعه کنید.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">بازارها</string>
   <string name="perpetuals_empty_state_no_markets_found">هیچ بازاری یافت نشد</string>
   <string name="rewards_title">پاداش‌ها</string>
-  <string name="rewards_share_text">با لینک معرفی من به Gem Wallet بپیوندید و پاداش کسب کنید: %1$s</string>
+  <string name="rewards_share_text">با لینک معرفی من به Anime Wallet بپیوندید و پاداش کسب کنید: %1$s</string>
   <string name="rewards_my_referral_code">کد معرف من</string>
   <string name="rewards_invite_friends_title">دعوت از دوستان</string>
   <string name="rewards_invite_friends_description">برای هر دوستی که عضو می‌شود %1$s کسب کنید.</string>
