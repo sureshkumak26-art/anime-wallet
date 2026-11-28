@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">في المزامنة</string>
   <string name="nodes_import_node_latest_block">أحدث كتلة</string>
   <string name="nodes_import_node_latency">كمون</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">التدفق</string>
   <string name="nodes_import_node_warning_message">قد تكون العقد المخصصة ضارة وقد تكشف بيانات معاملاتك أو تقدم معلومات خاطئة.</string>
   <string name="library_select_from_photo_library">اختر من مكتبة الصور</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">محفظة لا يمكنك الوصول إليها، ولكن يمكنك مشاهدة معاملاتها وحركاتها.</string>
   <string name="info_payment_verification_title">التحقق من الدفع</string>
   <string name="info_payment_verification_description">يتطلب التاجر معلومات إضافية قبل الدفع.</string>
-  <string name="info_network_fee_description">تتطلب كل معاملة على شبكة %1$s رسومًا بعملة %2$s تُدفع لعمال المناجم لمعالجة معاملتك، وليس Gem Wallet. تختلف رسوم الشبكة حسب استخدام الشبكة.</string>
+  <string name="info_network_fee_description">تتطلب كل معاملة على شبكة %1$s رسومًا بعملة %2$s تُدفع لعمال المناجم لمعالجة معاملتك، وليس Anime Wallet. تختلف رسوم الشبكة حسب استخدام الشبكة.</string>
   <string name="info_transaction_error_description">تعذّر إتمام المعاملة بسبب خطأ، مثل عدم كفاية الرصيد، أو إدخال غير صحيح، أو رفض من قِبل الشبكة. يُرجى مراجعة التفاصيل والمحاولة مرة أخرى.</string>
   <string name="info_transaction_refunded_description">تعذّر إتمام عملية التبديل، لذا أعاد المزود الأموال إلى محفظتك.</string>
   <string name="info_transaction_pending_description">تم إرسال المعاملة وهي بانتظار التأكيد على الشبكة. قد تختلف أوقات المعالجة. يُرجى مراجعة التحديثات.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">الأسواق</string>
   <string name="perpetuals_empty_state_no_markets_found">لم يتم العثور على الأسواق</string>
   <string name="rewards_title">مكافآت</string>
-  <string name="rewards_share_text">انضم إلى Gem Wallet عبر رابط الإحالة الخاص بي واربح مكافآت: %1$s</string>
+  <string name="rewards_share_text">انضم إلى Anime Wallet عبر رابط الإحالة الخاص بي واربح مكافآت: %1$s</string>
   <string name="rewards_my_referral_code">رمز الإحالة الخاص بي</string>
   <string name="rewards_invite_friends_title">ادعُ الأصدقاء</string>
   <string name="rewards_invite_friends_description">اكسب %1$s عن كل صديق ينضم.</string>
