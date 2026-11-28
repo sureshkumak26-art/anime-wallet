@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">To zatwierdzenie pozwala zwykłemu adresowi portfela (EOA) używać Twoich aktywów. Potwierdź tylko wtedy, gdy ufasz temu adresowi.</string>
   <string name="simulation_warning_nft_collection_approval_title">Zażądano pełnego dostępu do kolekcji NFT</string>
   <string name="simulation_warning_unlimited_token_approval_title">Nieograniczone zatwierdzanie tokenów</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Ostrzeżenie dotyczące bezpieczeństwa</string>
   <string name="rootcheck_jailbreak_body">Wygląda na to, że Twoje urządzenie ma jailbreak. Może to narazić portfel i środki na ryzyko.</string>
   <string name="rootcheck_body">Wygląda na to, że Twoje urządzenie ma dostęp root, co może znacznie zwiększyć ryzyko bezpieczeństwa. Korzystanie z tej aplikacji na urządzeniu zrootowanym może narazić Twoje zasoby na nieautoryzowany dostęp i potencjalną utratę. Ze względu na bezpieczeństwo Twoich środków zdecydowanie zalecamy korzystanie z urządzenia bez dostępu root.</string>
