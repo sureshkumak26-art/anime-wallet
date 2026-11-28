@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Em sincronia</string>
   <string name="nodes_import_node_latest_block">Último bloco</string>
   <string name="nodes_import_node_latency">Latência</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Transmissão</string>
   <string name="nodes_import_node_warning_message">Nós personalizados podem ser maliciosos e expor seus dados de transação ou fornecer informações falsas.</string>
   <string name="library_select_from_photo_library">Selecionar na biblioteca de fotos</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Uma carteira à qual você não tem acesso, mas pode monitorar suas transações e movimentos.</string>
   <string name="info_payment_verification_title">Verificação do pagamento</string>
   <string name="info_payment_verification_description">O comerciante requer informações adicionais antes do pagamento.</string>
-  <string name="info_network_fee_description">Cada transação na rede %1$s exige uma taxa em %2$s paga aos mineradores para processar sua transação, não à Gem Wallet. As taxas de rede variam de acordo com o uso da rede.</string>
+  <string name="info_network_fee_description">Cada transação na rede %1$s exige uma taxa em %2$s paga aos mineradores para processar sua transação, não à Anime Wallet. As taxas de rede variam de acordo com o uso da rede.</string>
   <string name="info_transaction_error_description">A transação não pôde ser concluída devido a um erro, como fundos insuficientes, entrada inválida ou rejeição pela rede. Revise os detalhes e tente novamente.</string>
   <string name="info_transaction_refunded_description">A troca não pôde ser concluída, então o provedor devolveu os fundos para sua carteira.</string>
   <string name="info_transaction_pending_description">A transação foi enviada e aguarda confirmação na rede. O tempo de processamento pode variar. Verifique novamente para obter atualizações.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Mercados</string>
   <string name="perpetuals_empty_state_no_markets_found">Nenhum mercado encontrado</string>
   <string name="rewards_title">Recompensas</string>
-  <string name="rewards_share_text">Entre na Gem Wallet com meu link de indicação e ganhe recompensas: %1$s</string>
+  <string name="rewards_share_text">Entre na Anime Wallet com meu link de indicação e ganhe recompensas: %1$s</string>
   <string name="rewards_my_referral_code">Meu código de indicação</string>
   <string name="rewards_invite_friends_title">Convide amigos</string>
   <string name="rewards_invite_friends_description">Ganhe %1$s por cada amigo que se inscrever.</string>
