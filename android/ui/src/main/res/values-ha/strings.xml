@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">A cikin Daidaitawa</string>
   <string name="nodes_import_node_latest_block">Sabbin Block</string>
   <string name="nodes_import_node_latency">Latency</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Stream</string>
   <string name="nodes_import_node_warning_message">Maɓallan da aka keɓance na iya zama masu cutarwa kuma suna iya fallasa bayanan ma\'amalar ku ko kuma samar da bayanan karya.</string>
   <string name="library_select_from_photo_library">Zaɓi daga Laburaren Hoto</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Wallet wanda ba ku da damar yin amfani da shi, amma kuna iya kallon ma\'amaloli da motsinsa.</string>
   <string name="info_payment_verification_title">Tabbatar da biyan kuɗi</string>
   <string name="info_payment_verification_description">Ɗan kasuwa yana buƙatar ƙarin bayani kafin biyan kuɗi.</string>
-  <string name="info_network_fee_description">Kowace ciniki akan hanyar sadarwar %1$s tana buƙatar kuɗi a cikin %2$s da aka biya ga masu hakar ma\'adinai don aiwatar da kasuwancin ku, ba Gem Wallet ba. Kudaden hanyar sadarwa sun bambanta dangane da amfani da hanyar sadarwa.</string>
+  <string name="info_network_fee_description">Kowace ciniki akan hanyar sadarwar %1$s tana buƙatar kuɗi a cikin %2$s da aka biya ga masu hakar ma\'adinai don aiwatar da kasuwancin ku, ba Anime Wallet ba. Kudaden hanyar sadarwa sun bambanta dangane da amfani da hanyar sadarwa.</string>
   <string name="info_transaction_error_description">Ba za a iya kammala cinikin ba saboda kuskure, kamar rashin isassun kuɗi, shigarwa mara inganci, ko kin amincewa da hanyar sadarwa. Da fatan za a sake nazarin cikakkun bayanai kuma a sake gwadawa.</string>
   <string name="info_transaction_refunded_description">Ba a iya kammala musanyar ba, don haka mai bayarwa ya mayar da kuɗin zuwa Wallet ɗinku.</string>
   <string name="info_transaction_pending_description">An ƙaddamar da ma\'amala kuma yana jiran tabbaci akan hanyar sadarwar. Lokutan sarrafawa na iya bambanta. Da fatan za a duba baya don sabuntawa.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Kasuwanni</string>
   <string name="perpetuals_empty_state_no_markets_found">Babu kasuwanni da aka samu</string>
   <string name="rewards_title">Lada</string>
-  <string name="rewards_share_text">Shiga Gem Wallet tare da hanyar haɗin yanar gizo na kuma sami lada: %1$s</string>
+  <string name="rewards_share_text">Shiga Anime Wallet tare da hanyar haɗin yanar gizo na kuma sami lada: %1$s</string>
   <string name="rewards_my_referral_code">Lambar gayyatata</string>
   <string name="rewards_invite_friends_title">Gayyaci Abokai</string>
   <string name="rewards_invite_friends_description">Sami %1$s ga kowane aboki da ya shiga.</string>
