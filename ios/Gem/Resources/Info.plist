@@ -31,6 +31,10 @@
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>
+		<key>CFBundleDisplayName</key>
+		<string>Anime Wallet</string>
+		<key>CFBundleName</key>
+		<string>Anime Wallet</string>
 			<key>CFBundleTypeRole</key>
 			<string>Viewer</string>
 			<key>CFBundleURLName</key>
