@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Sa Sync</string>
   <string name="nodes_import_node_latest_block">Pinakabagong Block</string>
   <string name="nodes_import_node_latency">Latency</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Stream</string>
   <string name="nodes_import_node_warning_message">Ang mga custom node ay maaaring maging malisyoso at maaaring maglantad ng iyong data ng transaksyon o magbigay ng maling impormasyon.</string>
   <string name="library_select_from_photo_library">Pumili mula sa Photo Library</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Isang wallet na wala kang access, ngunit maaari mong panoorin ang mga transaksyon at paggalaw nito.</string>
   <string name="info_payment_verification_title">Beripikasyon ng Bayad</string>
   <string name="info_payment_verification_description">Nangangailangan ang merchant ng karagdagang impormasyon bago ang bayad.</string>
-  <string name="info_network_fee_description">Ang bawat transaksyon sa %1$s network ay nangangailangan ng bayad sa %2$s na binabayaran sa mga minero upang maproseso ang iyong transaksyon, hindi ang Gem Wallet. Nag-iiba-iba ang mga bayarin sa network batay sa paggamit ng network.</string>
+  <string name="info_network_fee_description">Ang bawat transaksyon sa %1$s network ay nangangailangan ng bayad sa %2$s na binabayaran sa mga minero upang maproseso ang iyong transaksyon, hindi ang Anime Wallet. Nag-iiba-iba ang mga bayarin sa network batay sa paggamit ng network.</string>
   <string name="info_transaction_error_description">Hindi makumpleto ang transaksyon dahil sa isang error, tulad ng hindi sapat na pondo, hindi wastong input, o pagtanggi ng network. Pakisuri ang mga detalye at subukang muli.</string>
   <string name="info_transaction_refunded_description">Hindi nakumpleto ang pagpapalit, kaya ibinalik ng provider ang pondo sa iyong wallet.</string>
   <string name="info_transaction_pending_description">Naisumite na ang transaksyon at naghihintay ng kumpirmasyon sa network. Maaaring mag-iba ang mga oras ng pagproseso. Mangyaring bumalik para sa mga update.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Mga pamilihan</string>
   <string name="perpetuals_empty_state_no_markets_found">Walang nakitang mga merkado</string>
   <string name="rewards_title">Mga Gantimpala</string>
-  <string name="rewards_share_text">Sumali Gem Wallet gamit ang aking referral link at kumita ng mga gantimpala: %1$s</string>
+  <string name="rewards_share_text">Sumali Anime Wallet gamit ang aking referral link at kumita ng mga gantimpala: %1$s</string>
   <string name="rewards_my_referral_code">Ang aking referral code</string>
   <string name="rewards_invite_friends_title">Mag-imbita ng mga Kaibigan</string>
   <string name="rewards_invite_friends_description">Kumita ng %1$s para sa bawat kaibigang sasali.</string>
