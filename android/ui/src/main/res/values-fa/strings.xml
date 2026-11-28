@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">این تأییدیه به یک آدرس کیف پول معمولی (EOA) اجازه می‌دهد از دارایی‌های شما استفاده کند. فقط اگر به این آدرس اعتماد دارید تأیید کنید.</string>
   <string name="simulation_warning_nft_collection_approval_title">دسترسی کامل به مجموعه NFT درخواست شد</string>
   <string name="simulation_warning_unlimited_token_approval_title">تایید نامحدود توکن</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">هشدار امنیتی</string>
   <string name="rootcheck_jailbreak_body">به نظر می‌رسد دستگاه شما جیلبریک شده است. این می‌تواند کیف پول و دارایی‌های شما را در معرض خطر قرار دهد.</string>
   <string name="rootcheck_body">به نظر می رسد دستگاه شما دسترسی ریشه دارد که می تواند خطرات امنیتی را به میزان قابل توجهی افزایش دهد. استفاده از این برنامه در یک دستگاه روت شده ممکن است دارایی های شما را در معرض دسترسی غیرمجاز و از دست دادن احتمالی قرار دهد. برای ایمنی سرمایه خود، ما قویاً توصیه می کنیم از یک دستگاه غیر روت استفاده کنید.</string>
