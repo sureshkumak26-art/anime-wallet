@@ -255,7 +255,6 @@ pub fn sections(wallets_count: usize, notifications_available: bool, shows_rewar
         [
             Some(link(GemListRowTitle::Support, GemListRowIcon::Support, GemRowAction::Support)),
             shows_rewards.then(|| link(GemListRowTitle::Rewards, GemListRowIcon::Rewards, GemRowAction::Rewards)),
-            Some(link(GemListRowTitle::AboutUs, GemListRowIcon::AboutUs, GemRowAction::AboutUs)),
             developer_enabled.then(|| link(GemListRowTitle::Developer, GemListRowIcon::Developer, GemRowAction::Developer)),
         ]
         .into_iter()
@@ -469,7 +468,7 @@ mod tests {
                 vec![GemListRowTitle::Wallets, GemListRowTitle::Security],
                 vec![GemListRowTitle::Notifications, GemListRowTitle::Preferences],
                 vec![GemListRowTitle::WalletConnect],
-                vec![GemListRowTitle::Support, GemListRowTitle::Rewards, GemListRowTitle::AboutUs, GemListRowTitle::Developer],
+                vec![GemListRowTitle::Support, GemListRowTitle::Rewards, GemListRowTitle::Developer],
             ]
         );
 
@@ -479,7 +478,7 @@ mod tests {
                 vec![GemListRowTitle::Wallets, GemListRowTitle::Security],
                 vec![GemListRowTitle::Preferences],
                 vec![GemListRowTitle::WalletConnect],
-                vec![GemListRowTitle::Support, GemListRowTitle::AboutUs],
+                vec![GemListRowTitle::Support],
             ],
             "a device without notifications drops that row"
         );
