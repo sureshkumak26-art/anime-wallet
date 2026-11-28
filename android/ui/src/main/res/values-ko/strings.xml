@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">동기화됨</string>
   <string name="nodes_import_node_latest_block">최신 블록</string>
   <string name="nodes_import_node_latency">지연 시간</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">스트림</string>
   <string name="nodes_import_node_warning_message">사용자 지정 노드는 악의적일 수 있으며 거래 데이터를 노출하거나 허위 정보를 제공할 수 있습니다.</string>
   <string name="library_select_from_photo_library">사진 라이브러리에서 선택</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">접근할 수는 없지만 거래 및 이동을 볼 수 있는 지갑입니다.</string>
   <string name="info_payment_verification_title">결제 본인 확인</string>
   <string name="info_payment_verification_description">가맹점에서 결제 전에 추가 정보가 필요합니다.</string>
-  <string name="info_network_fee_description">%1$s 네트워크의 모든 거래에는 거래 처리를 위해 Gem Wallet이 아닌 채굴자에게 지불되는 %2$s 수수료가 필요합니다. 네트워크 수수료는 네트워크 사용량에 따라 다릅니다.</string>
+  <string name="info_network_fee_description">%1$s 네트워크의 모든 거래에는 거래 처리를 위해 Anime Wallet이 아닌 채굴자에게 지불되는 %2$s 수수료가 필요합니다. 네트워크 수수료는 네트워크 사용량에 따라 다릅니다.</string>
   <string name="info_transaction_error_description">자금 부족, 잘못된 입력, 네트워크 거부 등의 오류로 인해 거래를 완료할 수 없습니다. 세부 정보를 확인하고 다시 시도해 주세요.</string>
   <string name="info_transaction_refunded_description">교환을 완료할 수 없어 공급자가 자금을 지갑으로 돌려보냈습니다.</string>
   <string name="info_transaction_pending_description">거래가 제출되었으며 네트워크에서 확인을 기다리고 있습니다. 처리 시간은 다를 수 있습니다. 업데이트된 내용을 다시 확인해 주세요.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">시장</string>
   <string name="perpetuals_empty_state_no_markets_found">시장을 찾을 수 없습니다</string>
   <string name="rewards_title">보상</string>
-  <string name="rewards_share_text">제 추천 링크로 Gem Wallet에 가입하고 보상을 받으세요: %1$s</string>
+  <string name="rewards_share_text">제 추천 링크로 Anime Wallet에 가입하고 보상을 받으세요: %1$s</string>
   <string name="rewards_my_referral_code">내 추천 코드</string>
   <string name="rewards_invite_friends_title">친구 초대하기</string>
   <string name="rewards_invite_friends_description">친구가 가입할 때마다 %1$s 받으세요.</string>
