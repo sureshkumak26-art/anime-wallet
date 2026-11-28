@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">Toto schválení umožní běžné adrese peněženky (EOA) používat vaše aktiva. Potvrďte pouze tehdy, pokud této adrese důvěřujete.</string>
   <string name="simulation_warning_nft_collection_approval_title">Požadován plný přístup k NFT kolekci</string>
   <string name="simulation_warning_unlimited_token_approval_title">Neomezené schvalování tokenů</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Bezpečnostní varování</string>
   <string name="rootcheck_jailbreak_body">Vaše zařízení je zřejmě jailbreaknuté. To může ohrozit vaši peněženku a prostředky.</string>
   <string name="rootcheck_body">Zdá se, že vaše zařízení má přístup root, což může výrazně zvýšit bezpečnostní rizika. Používání této aplikace na zakořeněném zařízení může vystavit váš majetek neoprávněnému přístupu a potenciální ztrátě. Pro bezpečnost vašich finančních prostředků důrazně doporučujeme používat nerootované zařízení.</string>
