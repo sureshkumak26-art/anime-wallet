@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">Idhini hii inaruhusu anwani ya kawaida ya pochi (EOA) kutumia mali zako. Thibitisha tu ikiwa unaiamini anwani hii.</string>
   <string name="simulation_warning_nft_collection_approval_title">Ufikiaji kamili wa ukusanyaji wa NFT umeombwa</string>
   <string name="simulation_warning_unlimited_token_approval_title">Idhini ya tokeni isiyo na kikomo</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">Onyo la Usalama</string>
   <string name="rootcheck_jailbreak_body">Kifaa chako kinaonekana kimefanyiwa jailbreak. Hii inaweza kuweka mkoba na fedha zako hatarini.</string>
   <string name="rootcheck_body">Kifaa chako kinaonekana kuwa na ufikiaji wa mizizi, ambayo inaweza kuongeza hatari za usalama kwa kiasi kikubwa. Kutumia programu hii kwenye kifaa kilichozinduliwa kunaweza kufichua mali yako kwa ufikiaji usioidhinishwa na uwezekano wa hasara. Kwa usalama wa pesa zako, tunapendekeza sana kutumia kifaa kisicho na mizizi.</string>
