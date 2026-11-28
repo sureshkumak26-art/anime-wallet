@@ -1,5 +1,5 @@
 use super::with_utm_source;
-use primitives::{GEM_ANDROID_PACKAGE_ID, GEM_API_HOST, Platform, PlatformStore};
+use primitives::{GEM_API_HOST, Platform, PlatformStore};
 
 #[derive(uniffi::Enum, Clone)]
 pub enum PublicUrl {
