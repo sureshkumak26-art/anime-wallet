@@ -637,7 +637,7 @@
   <string name="simulation_warning_externally_owned_spender_description">यह स्वीकृति एक सामान्य वॉलेट पते (EOA) को आपकी संपत्तियों का उपयोग करने देती है। केवल तभी पुष्टि करें जब आप इस पते पर भरोसा करते हों।</string>
   <string name="simulation_warning_nft_collection_approval_title">संपूर्ण एनएफटी संग्रह तक पहुंच का अनुरोध किया गया है</string>
   <string name="simulation_warning_unlimited_token_approval_title">असीमित टोकन अनुमोदन</string>
-  <string name="application_name">Gem</string>
+  <string name="application_name">Anime Wallet</string>
   <string name="rootcheck_security_alert">सुरक्षा चेतावनी</string>
   <string name="rootcheck_jailbreak_body">आपका डिवाइस जेलब्रेक किया हुआ लगता है। इससे आपका वॉलेट और फंड जोखिम में पड़ सकते हैं।</string>
   <string name="rootcheck_body">ऐसा लगता है कि आपके डिवाइस में रूट एक्सेस है, जो सुरक्षा जोखिमों को काफी हद तक बढ़ा सकता है। रूट किए गए डिवाइस पर इस ऐप का उपयोग करने से आपकी संपत्ति अनधिकृत पहुंच और संभावित नुकसान के संपर्क में आ सकती है। आपके फंड की सुरक्षा के लिए, हम दृढ़ता से गैर-रूट किए गए डिवाइस का उपयोग करने की सलाह देते हैं।</string>
