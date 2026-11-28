@@ -410,7 +410,7 @@
   <string name="nodes_import_node_in_sync">Gesynchroniseerd</string>
   <string name="nodes_import_node_latest_block">Laatste blok</string>
   <string name="nodes_import_node_latency">Latentie</string>
-  <string name="nodes_gem_wallet_node">Gem Wallet Node</string>
+  <string name="nodes_gem_wallet_node">Anime Wallet Node</string>
   <string name="nodes_stream">Stream</string>
   <string name="nodes_import_node_warning_message">Aangepaste nodes kunnen kwaadaardig zijn en uw transactiegegevens blootleggen of valse informatie verstrekken.</string>
   <string name="library_select_from_photo_library">Selecteer uit Fotobibliotheek</string>
@@ -479,7 +479,7 @@
   <string name="info_watch_wallet_description">Een portemonnee waar u geen toegang toe heeft, maar wel de transacties en bewegingen ervan kunt bekijken.</string>
   <string name="info_payment_verification_title">Betalingsverificatie</string>
   <string name="info_payment_verification_description">De verkoper vereist aanvullende informatie vóór de betaling.</string>
-  <string name="info_network_fee_description">Voor elke transactie op het %1$s netwerk is een vergoeding van %2$s vereist, betaald aan mijnwerkers om uw transactie te verwerken, niet aan Gem Wallet. De netwerkkosten variëren afhankelijk van het netwerkgebruik.</string>
+  <string name="info_network_fee_description">Voor elke transactie op het %1$s netwerk is een vergoeding van %2$s vereist, betaald aan mijnwerkers om uw transactie te verwerken, niet aan Anime Wallet. De netwerkkosten variëren afhankelijk van het netwerkgebruik.</string>
   <string name="info_transaction_error_description">De transactie kon niet worden voltooid vanwege een fout, zoals onvoldoende saldo, ongeldige invoer of afwijzing door het netwerk. Controleer de details en probeer het opnieuw.</string>
   <string name="info_transaction_refunded_description">De ruil kon niet worden voltooid, dus de aanbieder heeft het geld teruggestuurd naar uw portemonnee.</string>
   <string name="info_transaction_pending_description">De transactie is verzonden en wacht op bevestiging op het netwerk. Verwerkingstijden kunnen variëren. Kom later terug voor updates.</string>
@@ -591,7 +591,7 @@
   <string name="perpetuals_markets">Markten</string>
   <string name="perpetuals_empty_state_no_markets_found">Geen markten gevonden</string>
   <string name="rewards_title">Beloningen</string>
-  <string name="rewards_share_text">Doe mee met Gem Wallet via mijn verwijzingslink en verdien beloningen: %1$s</string>
+  <string name="rewards_share_text">Doe mee met Anime Wallet via mijn verwijzingslink en verdien beloningen: %1$s</string>
   <string name="rewards_my_referral_code">Mijn verwijzingscode</string>
   <string name="rewards_invite_friends_title">Nodig vrienden uit</string>
   <string name="rewards_invite_friends_description">Verdien %1$s voor elke vriend die meedoet.</string>
